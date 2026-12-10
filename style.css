@@ -1,0 +1,27 @@
+body{
+    background-color: rgba(0, 0, 114, 0.781);
+}
+/* Mobile  -> 576px
+Tablet  -> 768px
+Laptop  -> 992px
+Desktop -> 1200px */
+@media screen and (min-width : 576px){
+    body{
+        background-color: aqua;
+    }
+}
+@media screen and (min-width : 768px){
+    body{
+        background-color: aquamarine;
+    }
+}
+@media screen and (min-width : 992x){
+    body{
+        background-color: blueviolet;
+    }
+}
+@media screen and (min-width : 1200){
+    body{
+        background-color: cadetblue;
+    }
+}
